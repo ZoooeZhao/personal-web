@@ -1,6 +1,6 @@
 # Flocker Image Replacement Guide
 
-There are now 65 numbered image slots. New Image 65 is the Impact image; existing slots 01–64 keep their numbers. Original Image 02 is split into three panels: new Images 02, 03, and 04. Every old image from 03 onward moves up by two (old 03 → new 05, old 62 → new 64). Image 01 is unchanged.
+There are now 64 active image slots. Image 05 (Swipable Event Cards Prototype) has been removed; its number is retired to preserve the remaining replacement filenames. New Image 65 is the Impact image; existing slots 01–64 keep their numbers. Original Image 02 is split into three panels: new Images 02, 03, and 04. Every old image from 03 onward moves up by two (old 03 → new 05, old 62 → new 64). Image 01 is unchanged.
 
 The original source inventory is retained in docs/content/flocker-assets.json. Original URLs load where available; unavailable images keep their numbered placeholders.
 
@@ -18,7 +18,6 @@ For any other slot, upload `image-NN.png` (or WebP, JPG, JPEG, SVG, GIF), using 
 | 02 | 02 (panel 1) | 79% Of Gen Z Are Lonely | [Source](https://static.wixstatic.com/media/61817c_ff33826d3273439e8126e9adcb520b42~mv2.png/v1/fill/w_784,h_146,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/61817c_ff33826d3273439e8126e9adcb520b42~mv2.png) |
 | 03 | 02 (panel 2) | 90% Want A Friendship App | [Source](https://static.wixstatic.com/media/61817c_ff33826d3273439e8126e9adcb520b42~mv2.png/v1/fill/w_784,h_146,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/61817c_ff33826d3273439e8126e9adcb520b42~mv2.png) |
 | 04 | 02 (panel 3) | 93% Would Go Out More Often | [Source](https://static.wixstatic.com/media/61817c_ff33826d3273439e8126e9adcb520b42~mv2.png/v1/fill/w_784,h_146,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/61817c_ff33826d3273439e8126e9adcb520b42~mv2.png) |
-| 05 | 03 | Swipable Event Cards Prototype | [Source](https://static.wixstatic.com/media/61817c_ad6b19c4cae64e77b931d370cc8d6edd~mv2.gif) |
 | 06 | 04 | Event Discovery Screen | [Source](https://static.wixstatic.com/media/61817c_86e54c0dba4f4714bb97aea8a8e491fb~mv2.png/v1/fill/w_178,h_368,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(47).png) |
 | 07 | 05 | Personalization Screen | [Source](https://static.wixstatic.com/media/61817c_8571a4486b694d619cce465b54d3a523~mv2.png/v1/fill/w_178,h_368,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(48).png) |
 | 08 | 06 | Personalization Prototype | [Source](https://static.wixstatic.com/media/61817c_72edc536e3e14429b1b0f018afe9b9af~mv2.gif) |
