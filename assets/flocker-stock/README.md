@@ -1,80 +1,88 @@
-# Flocker Image Replacement Guide
+# Flocker Image Guide
 
-There are now 64 active image slots. Image 05 (Swipable Event Cards Prototype) has been removed; its number is retired to preserve the remaining replacement filenames. New Image 65 is the Impact image; existing slots 01–64 keep their numbers. Original Image 02 is split into three panels: new Images 02, 03, and 04. Every old image from 03 onward moves up by two (old 03 → new 05, old 62 → new 64). Image 01 is unchanged.
+The page now uses uploaded `Flocker-XX` files. All originals are preserved. There are 64 active numbers (01–65, with 05 retired), displayed in 61 figures because combined survey charts appear once.
 
-The original source inventory is retained in docs/content/flocker-assets.json. Original URLs load where available; unavailable images keep their numbered placeholders.
+## File Naming
 
-The Process section has been removed. Impact now appears before the loneliness section with a new wide image slot, 65. Upload `image-65.png` (or another supported format) to replace it.
+- Single image: `Flocker-21.png` (also supports WebP, JPG, JPEG, SVG, GIF).
+- Combined frame: retain the uploaded name, such as `Flocker-13 14.png`. It appears once with a combined caption.
+- `Flocker-02 03 04.png` is cropped into three separate panels on the page. An individual `Flocker-02.png` replacement takes precedence for that panel.
+- Legacy `image-NN` files remain supported, after `Flocker-NN` files.
+- `Flocker-08.gif` and `Flocker-09.gif` remain animated; static first-frame posters are used for reduced motion.
 
-## Replacing An Image
+## Layout
 
-Upload `image-02.png`, `image-03.png`, or `image-04.png` as separate, already-cropped replacements for the infographic panels. Local replacements will not be cropped a second time. The three original-source panels are cropped from the existing horizontal infographic automatically.
+Images 06 and 07 remain in the personalization question section. Images 08 and 09 are the solution prototypes. Images 13–14, 16–17, and 18–19 are combined survey graphics with their full legends. Supporting screens remain visible together, with larger image areas. Loaded images can be enlarged with the keyboard-accessible full-size viewer (the three cropped infographic panels remain inline).
 
-For any other slot, upload `image-NN.png` (or WebP, JPG, JPEG, SVG, GIF), using the new two-digit number shown on the page. One file per number. The next Vite build matches local files automatically. For slots that used to be a GIF, a static PNG/WebP replacement is supported.
+## Remaining Placeholders
 
-| New Number | Original Number | Label | Original Image |
-| --- | --- | --- | --- |
-| 01 | 01 | Flocker Project Cover | [Source](https://static.wixstatic.com/media/61817c_738102193f9242ceb3006139cb7c4b07~mv2.png) |
-| 02 | 02 (panel 1) | 79% Of Gen Z Are Lonely | [Source](https://static.wixstatic.com/media/61817c_ff33826d3273439e8126e9adcb520b42~mv2.png/v1/fill/w_784,h_146,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/61817c_ff33826d3273439e8126e9adcb520b42~mv2.png) |
-| 03 | 02 (panel 2) | 90% Want A Friendship App | [Source](https://static.wixstatic.com/media/61817c_ff33826d3273439e8126e9adcb520b42~mv2.png/v1/fill/w_784,h_146,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/61817c_ff33826d3273439e8126e9adcb520b42~mv2.png) |
-| 04 | 02 (panel 3) | 93% Would Go Out More Often | [Source](https://static.wixstatic.com/media/61817c_ff33826d3273439e8126e9adcb520b42~mv2.png/v1/fill/w_784,h_146,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/61817c_ff33826d3273439e8126e9adcb520b42~mv2.png) |
-| 06 | 04 | Event Discovery Screen | [Source](https://static.wixstatic.com/media/61817c_86e54c0dba4f4714bb97aea8a8e491fb~mv2.png/v1/fill/w_178,h_368,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(47).png) |
-| 07 | 05 | Personalization Screen | [Source](https://static.wixstatic.com/media/61817c_8571a4486b694d619cce465b54d3a523~mv2.png/v1/fill/w_178,h_368,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(48).png) |
-| 08 | 06 | Personalization Prototype | [Source](https://static.wixstatic.com/media/61817c_72edc536e3e14429b1b0f018afe9b9af~mv2.gif) |
-| 09 | 07 | Discovery Prototype | [Source](https://static.wixstatic.com/media/61817c_0d3cb8fa24bf4ac8aefdc9082eb969c8~mv2.gif) |
-| 10 | 08 | Event-Type Categories | [Source](https://static.wixstatic.com/media/61817c_ba979fe29d214ad0ac9f3f96b74788e4~mv2.png/v1/fill/w_226,h_332,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Frame%201000002952%20(2).png) |
-| 11 | 09 | Mood-Based Categories | [Source](https://static.wixstatic.com/media/61817c_e278b69eaaca431d8d3d09e4d5487557~mv2.png/v1/fill/w_226,h_332,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Frame%201000002952.png) |
-| 12 | 10 | Event Discovery Research Overview | [Source](https://static.wixstatic.com/media/61817c_abf1e59163684fd1b2a421ca7c750beb~mv2.png/v1/fill/w_600,h_188,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202024-07-23%20020254.png) |
-| 13 | 11 | Survey Chart | [Source](https://static.wixstatic.com/media/61817c_70e7c77875a54ee5be0eca1021baf1d3~mv2.png/v1/fill/w_234,h_201,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Group%20133594.png) |
-| 14 | 12 | Survey Detail | [Source](https://static.wixstatic.com/media/61817c_0525db3a129d4081849555454436eea7~mv2.png/v1/crop/x_1353,y_329,w_651,h_309/fill/w_163,h_77,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/output%20(1).png) |
-| 15 | 13 | Survey Chart | [Source](https://static.wixstatic.com/media/61817c_b144869488074295b41d1e3896e03ad0~mv2.png/v1/fill/w_456,h_271,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/output%20(8).png) |
-| 16 | 14 | Survey Detail | [Source](https://static.wixstatic.com/media/61817c_5d667774132b48148480c82cbc16615e~mv2.png/v1/crop/x_1430,y_353,w_879,h_264/fill/w_221,h_66,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/output%20(2).png) |
-| 17 | 15 | Survey Chart | [Source](https://static.wixstatic.com/media/61817c_51c32b6cfdfb4f1885fc5887c2062bfa~mv2.png/v1/crop/x_680,y_14,w_3109,h_2374/fill/w_221,h_170,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Group%20133595.png) |
-| 18 | 16 | Survey Chart | [Source](https://static.wixstatic.com/media/61817c_e0f87192692b4560928dbb9e04ff7b5c~mv2.png/v1/crop/x_955,y_0,w_2806,h_2564/fill/w_188,h_172,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Group%20133596.png) |
-| 19 | 17 | Survey Detail | [Source](https://static.wixstatic.com/media/61817c_ad9bbc2ae333493e9b48e0cb73112f28~mv2.png/v1/crop/x_2004,y_683,w_243,h_217/fill/w_74,h_66,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/output%20(9).png) |
-| 20 | 18 | User Journey: Problem, Result, And Solution | [Source](https://static.wixstatic.com/media/61817c_7dbdac3d36fc44df805e73050ce4b917~mv2.png/v1/crop/x_122,y_113,w_8315,h_4166/fill/w_955,h_478,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/user%20journey%20(1).png) |
-| 21 | 19 | Event Discovery: Final Card | [Source](https://static.wixstatic.com/media/61817c_8a8699fb7fec43b3972f5924a7f706e9~mv2.png/v1/fill/w_220,h_454,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(1).png) |
-| 22 | 20 | Event Discovery: RSVP | [Source](https://static.wixstatic.com/media/61817c_f03de276fd0f479b90f0331c7b082dd0~mv2.png/v1/fill/w_220,h_454,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE.png) |
-| 23 | 21 | Early Event Card | [Source](https://static.wixstatic.com/media/61817c_178f8d37d943467195da6cac50e8088f~mv2.png/v1/crop/x_0,y_0,w_373,h_788/fill/w_157,h_331,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Frame%201000003049.png) |
-| 24 | 22 | Profile Access Exploration | [Source](https://static.wixstatic.com/media/61817c_1403338c1d444044ba8cd945a3dd00f0~mv2.png/v1/fill/w_157,h_338,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/iPhone%2014%20%26%2015%20Pro%20-%2017.png) |
-| 25 | 23 | Event Card Layout Exploration | [Source](https://static.wixstatic.com/media/61817c_036acc9d9dd24222b0eb4426b8e3a2d1~mv2.png/v1/fill/w_157,h_338,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/iPhone%2014%20%26%2015%20Pro%20-%2022.png) |
-| 26 | 24 | Text Hierarchy Exploration | [Source](https://static.wixstatic.com/media/61817c_f050a153a3754a7d9c668a2e00616de9~mv2.png/v1/fill/w_157,h_340,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Final_ecentcard_text.png) |
-| 27 | 25 | Friend Matching Exploration | [Source](https://static.wixstatic.com/media/61817c_8c7d00c79a644eb48fdd7af9b3e17cbe~mv2.png/v1/fill/w_157,h_340,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Final_eventcard_LFG%20(9).png) |
-| 28 | 26 | Browse Events | [Source](https://static.wixstatic.com/media/61817c_5c53e5e8997e472290c38ee8f561e2c3~mv2.png/v1/fill/w_220,h_454,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(6).png) |
-| 29 | 27 | Map And Heatmap | [Source](https://static.wixstatic.com/media/61817c_60bd1cd94e88484793f2b4baeeea1056~mv2.png/v1/fill/w_220,h_454,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(8).png) |
-| 30 | 28 | Original Drawer | [Source](https://static.wixstatic.com/media/61817c_843ee020f4294cebaefb1a342a2b5feb~mv2.png/v1/fill/w_151,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Frame%201000003050.png) |
-| 31 | 29 | Picture And Text Exploration | [Source](https://static.wixstatic.com/media/61817c_78a5a1ed45a14be59b2ef0869488807b~mv2.png/v1/fill/w_151,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/picture%2Btext.png) |
-| 32 | 30 | Floating Event Card | [Source](https://static.wixstatic.com/media/61817c_62f0bb81cfdb418aab4986f15848dd05~mv2.png/v1/fill/w_151,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/picture%2Btext%20(1).png) |
-| 33 | 31 | Map: Distant View | [Source](https://static.wixstatic.com/media/61817c_b249475dff2e41118bb5918b7a45477d~mv2.png/v1/fill/w_151,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/map%20page_distant%20(1).png) |
-| 34 | 32 | Map: Close View | [Source](https://static.wixstatic.com/media/61817c_58074fdae89a4c36bff4e82a686caa1a~mv2.png/v1/fill/w_151,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/map%20page_close%20(1).png) |
-| 35 | 33 | Category Colors | [Source](https://static.wixstatic.com/media/61817c_749de9b6e3844a8e9a054deccd9024e4~mv2.png/v1/fill/w_151,h_331,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/map%20page_close.png) |
-| 36 | 34 | Calendar And Weather | [Source](https://static.wixstatic.com/media/61817c_5eef1e8dfebb45db946ba6d643136243~mv2.png/v1/fill/w_220,h_454,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(13).png) |
-| 37 | 35 | Event Details In Calendar | [Source](https://static.wixstatic.com/media/61817c_03ce582b4e8e4043b48eb5fd50b9c075~mv2.png/v1/fill/w_220,h_454,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(15).png) |
-| 38 | 36 | Earlier Calendar UI | [Source](https://static.wixstatic.com/media/61817c_678ba354b88f4d41a94b171231e75e2e~mv2.png/v1/fill/w_156,h_338,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Final_eventcard_LFG%20(13).png) |
-| 39 | 37 | Calendar Layout Exploration | [Source](https://static.wixstatic.com/media/61817c_c890e0f5b63c4728883577d2cc225e0e~mv2.png/v1/fill/w_157,h_340,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Final_eventcard_LFG%20(12).png) |
-| 40 | 38 | Day View Exploration | [Source](https://static.wixstatic.com/media/61817c_df5835546a574187909fb1eaa4d83eba~mv2.png/v1/fill/w_156,h_338,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Final_eventcard_LFG%20(14).png) |
-| 41 | 39 | Event Detail View | [Source](https://static.wixstatic.com/media/61817c_9bb6103d1085475facb76f8c3c283a0c~mv2.png/v1/fill/w_156,h_338,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Final_eventcard_LFG%20(17).png) |
-| 42 | 40 | Weather Integration | [Source](https://static.wixstatic.com/media/61817c_8cb4a57a0e2d46658be7dfb4e42c021d~mv2.png/v1/fill/w_165,h_338,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Final_eventcard_LFG%20(15).png) |
-| 43 | 41 | Manage Attendees | [Source](https://static.wixstatic.com/media/61817c_0d086189c4334fdf8687213818432699~mv2.png/v1/fill/w_220,h_454,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(12).png) |
-| 44 | 42 | Attendee Profile Card | [Source](https://static.wixstatic.com/media/61817c_3cd1746008fa47f0b8e2e416037f92dc~mv2.png/v1/fill/w_220,h_454,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(11).png) |
-| 45 | 43 | All Attendees | [Source](https://static.wixstatic.com/media/61817c_48ba77a9b152410fbf128e0c38d38dd9~mv2.png/v1/fill/w_151,h_327,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/chat%20page.png) |
-| 46 | 44 | Attendee Matching | [Source](https://static.wixstatic.com/media/61817c_290f4d1fe2d2498f8b6165d141bdd97b~mv2.png/v1/fill/w_156,h_338,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/create%20event_final%20(1).png) |
-| 47 | 45 | Profile Card Exploration | [Source](https://static.wixstatic.com/media/61817c_db45c3c732c9441a8a1717c208fd669b~mv2.png/v1/fill/w_156,h_340,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/create%20event_final.png) |
-| 48 | 46 | List View Exploration | [Source](https://static.wixstatic.com/media/61817c_79506cbf342f4274814d9593aba5ebdd~mv2.png/v1/fill/w_157,h_340,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/profile-personal%20view.png) |
-| 49 | 47 | Public Profile Exploration | [Source](https://static.wixstatic.com/media/61817c_148d74a28b5543e3bbbf045f9744d789~mv2.png/v1/fill/w_157,h_340,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/profile-public%20view%20(unfollowed).png) |
-| 50 | 48 | Chat: Screen 1 | [Source](https://static.wixstatic.com/media/61817c_d10541a105fe432194c781defd58fd18~mv2.png/v1/fill/w_151,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(26).png) |
-| 51 | 49 | Chat: Screen 2 | [Source](https://static.wixstatic.com/media/61817c_e66444ab57f8461eb65f745df5652775~mv2.png/v1/fill/w_156,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(27).png) |
-| 52 | 50 | Event Detail: Screen 1 | [Source](https://static.wixstatic.com/media/61817c_7481dfde5cff43c4ba309c492c5f320d~mv2.png/v1/fill/w_156,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(28).png) |
-| 53 | 51 | Event Detail: Screen 2 | [Source](https://static.wixstatic.com/media/61817c_e2d71b661a22470ebc49d2cad51778d0~mv2.png/v1/fill/w_157,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(29).png) |
-| 54 | 52 | Post Feed: Screen 1 | [Source](https://static.wixstatic.com/media/61817c_29f7a26421744819b880d918d4cc83f1~mv2.png/v1/fill/w_157,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(30).png) |
-| 55 | 53 | Post Feed: Screen 2 | [Source](https://static.wixstatic.com/media/61817c_8eb8fe734e0e4f3e911516961c4a5704~mv2.png/v1/fill/w_151,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(32).png) |
-| 56 | 54 | Event Check-In: Screen 1 | [Source](https://static.wixstatic.com/media/61817c_22a9e42cc3e84ff4a3f8d57e1abd8c2a~mv2.png/v1/fill/w_156,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(33).png) |
-| 57 | 55 | Event Check-In: Screen 2 | [Source](https://static.wixstatic.com/media/61817c_0a7d5a97e6eb45ca99f4cd9205a7949c~mv2.png/v1/fill/w_156,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(36).png) |
-| 58 | 56 | Filter: Screen 1 | [Source](https://static.wixstatic.com/media/61817c_926f74ec225843c1ae2fa48ce26fac54~mv2.png/v1/fill/w_157,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(34).png) |
-| 59 | 57 | Filter: Screen 2 | [Source](https://static.wixstatic.com/media/61817c_2a6a35d2d3a846aa9cb3b5086576b634~mv2.png/v1/fill/w_157,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(37).png) |
-| 60 | 58 | AI Image Generation: Screen 1 | [Source](https://static.wixstatic.com/media/61817c_4719688866da4f9da80c09d09b35ea71~mv2.png/v1/fill/w_151,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(42).png) |
-| 61 | 59 | AI Image Generation: Screen 2 | [Source](https://static.wixstatic.com/media/61817c_25e283834eda427a9cee5c34512dd0b3~mv2.png/v1/fill/w_156,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(41).png) |
-| 62 | 60 | Sign Up: Screen 1 | [Source](https://static.wixstatic.com/media/61817c_7723f72d6ec5444fbb21c8bc6694f5ab~mv2.png/v1/fill/w_156,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(40).png) |
-| 63 | 61 | Sign Up: Screen 2 | [Source](https://static.wixstatic.com/media/61817c_0a0182184495460b83ca32b97411ee1f~mv2.png/v1/fill/w_157,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(39).png) |
-| 64 | 62 | Sign Up: Screen 3 | [Source](https://static.wixstatic.com/media/61817c_0b82977ac897477fa084a8a4ac75d400~mv2.png/v1/fill/w_157,h_323,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%F0%9F%96%BC%EF%B8%8F%20PLACE%20YOUR%20SCREEN%20HERE%20(38).png) |
-| 65 | New | Flocker Project Impact | New image slot |
+The homepage cover is retained for 01. Slots 06, 07, 10, 11, 12, 56, and 65 have no matching upload yet, so they retain the original-source/placeholder fallback. Upload the corresponding `Flocker-XX` file to fill them. Image 05 stays removed.
+
+## Replacement Mapping
+
+| Number | Content | Local File |
+| --- | --- | --- |
+| 01 | Flocker Project Cover | Existing cover |
+| 02 | 79% Of Gen Z Are Lonely | Flocker-02 03 04.png |
+| 03 | 90% Want A Friendship App | Flocker-02 03 04.png |
+| 04 | 93% Would Go Out More Often | Flocker-02 03 04.png |
+| 06 | Event Discovery Screen | Not uploaded |
+| 07 | Personalization Screen | Not uploaded |
+| 08 | Personalization Prototype | Flocker-08.gif |
+| 09 | Discovery Prototype | Flocker-09.gif |
+| 10 | Event-Type Categories | Not uploaded |
+| 11 | Mood-Based Categories | Not uploaded |
+| 12 | Event Discovery Research Overview | Not uploaded |
+| 13 | Survey Chart | Flocker-13 14.png |
+| 14 | Survey Detail | Flocker-13 14.png |
+| 15 | Survey Chart | Flocker-15.png |
+| 16 | Survey Detail | Flocker-16 17.png |
+| 17 | Survey Chart | Flocker-16 17.png |
+| 18 | Survey Chart | Flocker-18 19.png |
+| 19 | Survey Detail | Flocker-18 19.png |
+| 20 | User Journey: Problem, Result, And Solution | Flocker-20.png |
+| 21 | Event Discovery: Final Card | Flocker-21.png |
+| 22 | Event Discovery: RSVP | Flocker-22.png |
+| 23 | Early Event Card | Flocker-23.png |
+| 24 | Profile Access Exploration | Flocker-24.png |
+| 25 | Event Card Layout Exploration | Flocker-25.png |
+| 26 | Text Hierarchy Exploration | Flocker-26.png |
+| 27 | Friend Matching Exploration | Flocker-27.png |
+| 28 | Browse Events | Flocker-28.png |
+| 29 | Map And Heatmap | Flocker-29.png |
+| 30 | Original Drawer | Flocker-30.png |
+| 31 | Picture And Text Exploration | Flocker-31.png |
+| 32 | Floating Event Card | Flocker-32.png |
+| 33 | Map: Distant View | Flocker-33.png |
+| 34 | Map: Close View | Flocker-34.png |
+| 35 | Category Colors | Flocker-35.png |
+| 36 | Calendar And Weather | Flocker-36.png |
+| 37 | Event Details In Calendar | Flocker-37.png |
+| 38 | Earlier Calendar UI | Flocker-38.png |
+| 39 | Calendar Layout Exploration | Flocker-39.png |
+| 40 | Day View Exploration | Flocker-40.png |
+| 41 | Event Detail View | Flocker-41.png |
+| 42 | Weather Integration | Flocker-42.png |
+| 43 | Manage Attendees | Flocker-43.png |
+| 44 | Attendee Profile Card | Flocker-44.png |
+| 45 | All Attendees | Flocker-45.png |
+| 46 | Attendee Matching | Flocker-46.png |
+| 47 | Profile Card Exploration | Flocker-47.png |
+| 48 | List View Exploration | Flocker-48.png |
+| 49 | Public Profile Exploration | Flocker-49.png |
+| 50 | Chat: Screen 1 | Flocker-50.png |
+| 51 | Chat: Screen 2 | Flocker-51.png |
+| 52 | Event Detail: Screen 1 | Flocker-52.png |
+| 53 | Event Detail: Screen 2 | Flocker-53.png |
+| 54 | Post Feed: Screen 1 | Flocker-54.png |
+| 55 | Post Feed: Screen 2 | Flocker-55.png |
+| 56 | Event Check-In: Screen 1 | Not uploaded |
+| 57 | Event Check-In: Screen 2 | Flocker-57.png |
+| 58 | Filter: Screen 1 | Flocker-58.png |
+| 59 | Filter: Screen 2 | Flocker-59.png |
+| 60 | AI Image Generation: Screen 1 | Flocker-60.png |
+| 61 | AI Image Generation: Screen 2 | Flocker-61.png |
+| 62 | Sign Up: Screen 1 | Flocker-62.png |
+| 63 | Sign Up: Screen 2 | Flocker-63.png |
+| 64 | Sign Up: Screen 3 | Flocker-64.png |
+| 65 | Flocker Project Impact | Not uploaded |
