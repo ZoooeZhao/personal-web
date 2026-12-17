@@ -14,9 +14,9 @@ The page now uses uploaded `Flocker-XX` files. All originals are preserved. Ther
 
 Images 06 and 07 are removed, along with previously removed Image 05. Images 08 and 09 are the solution prototypes. Images 13–14, 16–17, and 18–19 are combined survey graphics with their full legends. Supporting screens remain visible together, with larger image areas. Loaded images can be enlarged with the keyboard-accessible full-size viewer (the three cropped infographic panels remain inline).
 
-## Remaining Placeholders
+## Current Image Status
 
-The homepage cover is retained for 01. Slot 65 has no matching upload yet and retains its labeled placeholder. Images 10, 11, 12, and 56 now use the new uploads. Images 05–07 stay removed.
+The homepage cover is retained for 01. All active image slots now have uploads, except 01 which retains the existing homepage cover. Image 65 uses Flocker-65.gif. Images 05–07 stay removed.
 
 ## Replacement Mapping
 
@@ -83,4 +83,6 @@ The homepage cover is retained for 01. Slot 65 has no matching upload yet and re
 | 62 | Sign Up: Screen 1 | Flocker-62.png |
 | 63 | Sign Up: Screen 2 | Flocker-63.png |
 | 64 | Sign Up: Screen 3 | Flocker-64.png |
-| 65 | Flocker Project Impact | Not uploaded |
+| 65 | Flocker Project Impact | Flocker-65.gif |
+
+Visible captions and numbered image titles have been removed from the page. Stable image numbers remain in figure data attributes and this guide. Impact uses a two-column layout with counters on the left and Image 65 on the right; the GIF has a static reduced-motion poster.
