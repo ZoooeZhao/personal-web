@@ -1,6 +1,6 @@
 # Flocker Image Guide
 
-The page now uses uploaded `Flocker-XX` files. All originals are preserved. There are 64 active numbers (01–65, with 05 retired), displayed in 61 figures because combined survey charts appear once.
+The page now uses uploaded `Flocker-XX` files. All originals are preserved. There are 62 active numbers (01–65, with 05–07 retired), displayed in 59 figures because combined survey charts appear once.
 
 ## File Naming
 
@@ -12,11 +12,11 @@ The page now uses uploaded `Flocker-XX` files. All originals are preserved. Ther
 
 ## Layout
 
-Images 06 and 07 remain in the personalization question section. Images 08 and 09 are the solution prototypes. Images 13–14, 16–17, and 18–19 are combined survey graphics with their full legends. Supporting screens remain visible together, with larger image areas. Loaded images can be enlarged with the keyboard-accessible full-size viewer (the three cropped infographic panels remain inline).
+Images 06 and 07 are removed, along with previously removed Image 05. Images 08 and 09 are the solution prototypes. Images 13–14, 16–17, and 18–19 are combined survey graphics with their full legends. Supporting screens remain visible together, with larger image areas. Loaded images can be enlarged with the keyboard-accessible full-size viewer (the three cropped infographic panels remain inline).
 
 ## Remaining Placeholders
 
-The homepage cover is retained for 01. Slots 06, 07, 10, 11, 12, 56, and 65 have no matching upload yet, so they retain the original-source/placeholder fallback. Upload the corresponding `Flocker-XX` file to fill them. Image 05 stays removed.
+The homepage cover is retained for 01. Slot 65 has no matching upload yet and retains its labeled placeholder. Images 10, 11, 12, and 56 now use the new uploads. Images 05–07 stay removed.
 
 ## Replacement Mapping
 
@@ -26,13 +26,11 @@ The homepage cover is retained for 01. Slots 06, 07, 10, 11, 12, 56, and 65 have
 | 02 | 79% Of Gen Z Are Lonely | Flocker-02 03 04.png |
 | 03 | 90% Want A Friendship App | Flocker-02 03 04.png |
 | 04 | 93% Would Go Out More Often | Flocker-02 03 04.png |
-| 06 | Event Discovery Screen | Not uploaded |
-| 07 | Personalization Screen | Not uploaded |
 | 08 | Personalization Prototype | Flocker-08.gif |
 | 09 | Discovery Prototype | Flocker-09.gif |
-| 10 | Event-Type Categories | Not uploaded |
-| 11 | Mood-Based Categories | Not uploaded |
-| 12 | Event Discovery Research Overview | Not uploaded |
+| 10 | Event-Type Categories | Flocker-10.png |
+| 11 | Mood-Based Categories | Flocker-11.png |
+| 12 | Event Discovery Research Overview | flocker-12.png |
 | 13 | Survey Chart | Flocker-13 14.png |
 | 14 | Survey Detail | Flocker-13 14.png |
 | 15 | Survey Chart | Flocker-15.png |
@@ -76,7 +74,7 @@ The homepage cover is retained for 01. Slots 06, 07, 10, 11, 12, 56, and 65 have
 | 53 | Event Detail: Screen 2 | Flocker-53.png |
 | 54 | Post Feed: Screen 1 | Flocker-54.png |
 | 55 | Post Feed: Screen 2 | Flocker-55.png |
-| 56 | Event Check-In: Screen 1 | Not uploaded |
+| 56 | Event Check-In: Screen 1 | Flocker-56.png |
 | 57 | Event Check-In: Screen 2 | Flocker-57.png |
 | 58 | Filter: Screen 1 | Flocker-58.png |
 | 59 | Filter: Screen 2 | Flocker-59.png |
