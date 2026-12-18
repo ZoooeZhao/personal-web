@@ -26,8 +26,8 @@ The homepage cover is retained for 01. All active image slots now have uploads, 
 | 02 | 79% Of Gen Z Are Lonely | Flocker-02 03 04.png |
 | 03 | 90% Want A Friendship App | Flocker-02 03 04.png |
 | 04 | 93% Would Go Out More Often | Flocker-02 03 04.png |
-| 08 | Personalization Prototype | Flocker-08.gif |
-| 09 | Discovery Prototype | Flocker-09.gif |
+| 08 | Swipable Event Cards Prototype | Flocker-08.gif |
+| 09 | Sign-Up Interests Prototype | Flocker-09.gif |
 | 10 | Event-Type Categories | Flocker-10.png |
 | 11 | Mood-Based Categories | Flocker-11.png |
 | 12 | Event Discovery Research Overview | flocker-12.png |
@@ -86,3 +86,5 @@ The homepage cover is retained for 01. All active image slots now have uploads, 
 | 65 | Flocker Project Impact | Flocker-65.gif |
 
 Visible captions and numbered image titles have been removed from the page. Stable image numbers remain in figure data attributes and this guide. Impact uses a two-column layout with counters on the left and Image 65 on the right; the GIF has a static reduced-motion poster.
+
+Challenge image placement: 08 sits beside Swipable Event Cards, 09 beside Sign-Up Interests, and 10–11 beside Mood-Based Recommendations. Each pair stacks together on mobile.
