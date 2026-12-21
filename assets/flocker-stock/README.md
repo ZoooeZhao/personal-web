@@ -88,3 +88,5 @@ The homepage cover is retained for 01. All active image slots now have uploads, 
 Visible captions and numbered image titles have been removed from the page. Stable image numbers remain in figure data attributes and this guide. Impact uses a two-column layout with counters on the left and Image 65 on the right; the GIF has a static reduced-motion poster.
 
 Challenge image placement: 08 sits beside Swipable Event Cards, 09 beside Sign-Up Interests, and 10–11 beside Mood-Based Recommendations. Each pair stacks together on mobile.
+
+Research Images 13–14 and 15 keep their untouched original files; only their inline display is cropped to replace the embedded takeaway text with baseline-aligned native text. Replacing those exports with different dimensions requires reviewing the inline crop heights. Flocker-59.png uses a content-hash query in its rendered image URL to avoid stale caches.
