@@ -1,6 +1,6 @@
 # HIPPRA image replacements
 
-Add original project images here as `Hippra-XX.png`, `.jpg`, `.webp`, `.svg`, or `.gif`. Keep the two-digit numbers below; local files automatically replace the corresponding remote image or placeholder at build time. For GIFs, an optional `Hippra-XX-poster.png` provides a reduced-motion still.
+Add original project images here as `Hippra-XX.png`, `.jpg`, `.webp`, `.svg`, or `.gif`. Every image on the HIPPRA page displays its matching `Hippra-XX` label, including images inside collapsed iterations. Expand an iteration to see its image labels. Keep the two-digit numbers below; local files automatically replace the corresponding remote image or placeholder at build time. For GIFs, an optional `Hippra-XX-poster.png` provides a reduced-motion still.
 
 The cover currently uses the existing homepage HIPPRA image. All Impact numbers are intentionally TBD.
 
