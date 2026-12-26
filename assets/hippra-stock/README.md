@@ -1,6 +1,6 @@
 # HIPPRA image replacements
 
-Add original project images here as `Hippra-XX.png`, `.jpg`, `.webp`, `.svg`, or `.gif`. Every image on the HIPPRA page displays its matching `Hippra-XX` label, including images inside collapsed iterations. Expand an iteration to see its image labels. Keep the two-digit numbers below; local files automatically replace the corresponding remote image or placeholder at build time. For GIFs, an optional `Hippra-XX-poster.png` provides a reduced-motion still.
+Upload original project images to `public/assets/HIPPRA-stock/` as `Hippra-XX.png`, `.jpg`, `.webp`, `.svg`, or `.gif`. Every image on the HIPPRA page displays its matching `Hippra-XX` label, including images inside collapsed iterations. Expand an iteration to see its image labels. Keep the two-digit numbers below; local files automatically replace the corresponding remote image or placeholder at build time. For GIFs, an optional `Hippra-XX-poster.png` provides a reduced-motion still.
 
 The cover currently uses the existing homepage HIPPRA image. Impact figures match the original case study: 32%, 20, and 50+.
 
@@ -49,3 +49,5 @@ The cover currently uses the existing homepage HIPPRA image. Impact figures matc
 | `Hippra-41.png` | Notifications: My Posts |
 | `Hippra-42.png` | Settings: Account |
 | `Hippra-43.png` | Final Profile |
+
+The `hippra-09 10.png` upload is used for slot 10; the separate `hippra-09.png` remains in slot 09. Uploaded assets take precedence over legacy lowercase-folder assets.
