@@ -29,7 +29,7 @@ The cover currently uses the existing homepage HIPPRA image. Impact figures matc
 | `Hippra-21.png` | Dashboard Wireframe |
 | `Hippra-22.png` | Dashboard Initial Design |
 | `Hippra-23.png` | Dashboard Iteration One |
-| `Hippra-24.png` | Dashboard Ideation Two |
+| `Hippra-24.png` | Dashboard Iteration Two |
 | `Hippra-25.png` | Final Dashboard |
 | `Hippra-26.png` | Original Post Creation: Overview |
 | `Hippra-27.png` | Original Post Creation: Content |
