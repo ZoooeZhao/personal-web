@@ -1,5 +1,7 @@
 # Labcorp Case Study Assets
 
+Every content image is labeled **Image 01** through **Image 20** on the page. Match that number to the filename below. Numbers are stable even when images move to match the original layout.
+
 Upload files here as `labcorp-01.png`, etc. PNG, JPG, WebP, SVG, and GIF are supported. Keep patient information de-identified. Filenames map to these existing image slots automatically during builds.
 
 - **01** — Patient Lab Report — Final Design
