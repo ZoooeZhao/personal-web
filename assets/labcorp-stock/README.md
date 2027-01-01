@@ -1,6 +1,6 @@
 # Labcorp Case Study Assets
 
-Every content image is labeled **Image 01** through **Image 21** on the page. Match that number to the filename below. Numbers are stable even when images move to match the original layout.
+Every content image is labeled **Image 01** through **Image 25** on the page. Match that number to the filename below. Numbers are stable even when images move to match the original layout.
 
 Upload files here as `labcorp-01.png`, etc. PNG, JPG, WebP, SVG, and GIF are supported. Keep patient information de-identified. Filenames map to these existing image slots automatically during builds.
 
@@ -28,3 +28,12 @@ Upload files here as `labcorp-01.png`, etc. PNG, JPG, WebP, SVG, and GIF are sup
 - **21** — Impact — Patient Report Overview
 
 Original image links and page text are preserved in `docs/content/labcorp-assets.json` and `labcorp-source.txt`. Missing uploads render descriptive placeholders; no research charts or product screens have been fabricated.
+
+## Additional First-Carousel Images
+
+The first carousel contains seven unique slots: 03, 04, 05, 22, 23, 24, 25. Image 01 remains excluded.
+
+- **22** — Additional Lab Report View (placeholder; upload `labcorp-22.png`)
+- **23** — Additional Lab Report View (placeholder; upload `labcorp-23.png`)
+- **24** — Additional Lab Report View (placeholder; upload `labcorp-24.png`)
+- **25** — Additional Lab Report View (placeholder; upload `labcorp-25.png`)
