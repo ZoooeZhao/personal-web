@@ -37,3 +37,7 @@ The first carousel contains seven unique slots: 03, 04, 05, 22, 23, 24, 25. Imag
 - **23** — Additional Lab Report View (placeholder; upload `labcorp-23.png`)
 - **24** — Additional Lab Report View (placeholder; upload `labcorp-24.png`)
 - **25** — Additional Lab Report View (placeholder; upload `labcorp-25.png`)
+
+## Current Uploads
+
+23 uploaded images now fill all displayed slots except Image 25. Both `labcorp-XX` and `lapcorp-XX` filenames are supported; a correctly spelled `labcorp-XX` wins if both exist. GIFs use first-frame poster images when reduced motion is enabled. Image 01 stays excluded.
